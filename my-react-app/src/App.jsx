@@ -64,7 +64,7 @@ export default function App() {
         {/* Top Nav */}
         <nav className="py-8 flex items-center justify-between text-[11px] uppercase tracking-[0.25em] text-slate-400">
           <span className="text-white font-semibold tracking-[0.3em]">
-            BRAND LOGO
+            PACIFIC PULSE
           </span>
           <div className="flex gap-8">
             <a href="#about" className="hover:text-white transition">About</a>
@@ -79,16 +79,63 @@ export default function App() {
             discover the world of
           </p>
           <h1 className="font-editorial text-5xl md:text-7xl font-normal uppercase tracking-[0.08em] text-white leading-tight">
-            Placeholder Title
+            Pacific Pulse
           </h1>
           <p className="text-xs uppercase tracking-[0.22em] text-slate-400 mt-5">
             {/* Placeholder text replace later */}
-            Lorem ipsum dolor sit amet • Consectetur adipiscing elit
+            Where the Ocean's Rhythm Meets Human Passion
           </p>
         </header>
 
+        <section id="about" className="py-16 border-t border-white/10 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+          <div className="md:col-span-4">
+            <p className="text-[11px] uppercase tracking-[0.25em] text-cyan-300/80 mb-2">
+          About Us
+          </p>
+          <h2 className="font-editorial text-4xl md:text-5xl text-white">
+            Our Mission
+            </h2>
+          </div>
+
+          <div className="md:col-span-8 max-w-xl">
+            <p className="text-base md:text-lg text-slate-200/90 font-light leading-relaxed">
+              Pacific Pulse aims to restore the health and vitality of our oceans. Based on the California Coast, we collaborate with and educate local communities about marine conservation.
+            </p>
+
+            <div className="mt-8 pt-6 border-t border-white/10 grid grid-cols-3 gap-6">
+              <div>
+                <span className="font-editorial text-3xl md:text-4xl text-white block">
+                  840+
+                </span>
+                <span className="text-[10px] uppercase tracking-[0.2em] text-cyan-300/80 mt-1 block">
+                  Lbs of Debris Removed
+                </span>
+              </div>
+
+              <div>
+                <span className="font-editorial text-3xl md:text-4xl text-white block">
+                  12+
+                </span>
+                <span className="text-[10px] uppercase tracking-[0.2em] text-cyan-300/80 mt-1 block">
+                  Local Coves and Beaches Cleaned
+                </span>
+              </div>
+
+              <div>
+                <span className="font-editorial text-3xl md:text-4xl text-white block">
+                  345+
+                </span>
+                <span className="text-[10px] uppercase tracking-[0.2em] text-cyan-300/80 mt-1 block">
+                  Community Volunteers
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
         {/* Everything below this is the sign up form */}
-        <section id="register" className="py-16 border-t border-white/10 grid grid-cols-12 gap-10">
+        <section id="register" className="py-16 border-t border-white/10 grid grid-cols-1 md:grid-cols-12 gap-10">
           <div className="md:col-span-4">
             <p className="text-[11px] uppercase tracking-[0.25em] text-cyan-300/80 mb-2">
               Join Us
@@ -399,6 +446,41 @@ export default function App() {
           })}
         </div>
       </section>
+              {/* === MINIMALIST EDITORIAL FOOTER === */}
+        <footer className="mt-24 pt-12 pb-16 border-t border-white/10 text-xs text-slate-400">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            {/* Left: Brand & Tagline */}
+            <div>
+              <span className="text-white font-semibold uppercase tracking-[0.3em] block mb-1.5">
+                PACIFIC PULSE
+              </span>
+              <p className="text-xs text-slate-400 font-light">
+                Coastal Stewardship & Marine Restoration • California Coast
+              </p>
+            </div>
+
+            {/* Right: Quick Anchor Links */}
+            <div className="flex gap-8 text-[11px] uppercase tracking-[0.25em]">
+              <a href="#about" className="hover:text-white transition">
+                Our Mission
+              </a>
+              <a href="#register" className="hover:text-white transition">
+                Volunteer
+              </a>
+              <a href="#schedule" className="hover:text-white transition">
+                Schedule
+              </a>
+            </div>
+          </div>
+
+          {/* Footer Disclaimed and Copyright here. This is a prototype and not an actual organization. */}
+          <div className="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[11px] text-slate-500">
+            <span>© {new Date().getFullYear()} Pacific Pulse</span>
+            <span>
+              Pacific Pulse is a conceptual frontend prototype for a school project. Events and venues shown are for demonstration purposes only and do not reflect actual events or organizations. This is not representative of an actual organization.
+            </span>
+          </div>
+        </footer>
       </div>
     </div>
   );
